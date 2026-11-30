@@ -40,30 +40,34 @@ export const SITE_CONFIG = {
   brandName: BRAND_NAME,
   tagline: 'Architecture · Bespoke Interiors · Turnkey Construction',
   seo: {
-    title: `${BRAND_NAME} | Interior Designers in Vadodara`,
-    description: `${BRAND_NAME} is a luxury interior design, architectural planning, and turnkey construction studio in Vadodara, Gujarat. Rated 4.9★ by 171+ clients.`,
+    title: `${BRAND_NAME} | Interior Design & Architecture Studio`,
+    description: `${BRAND_NAME} is a luxury interior design, architectural planning, and turnkey construction studio crafting timeless residential and commercial spaces.`,
     ogType: 'website',
   },
   contact: {
-    phoneDisplay: '076002 10409',
-    phoneHref: 'tel:+917600210409',
-    phoneSchema: '+91 76002 10409',
-    whatsappNumber: '917600210409',
-    whatsappMessage: `Hello ${BRAND_NAME} Studio, I would like to book an interior design / architecture consultation in Vadodara.`,
-    email: `studio@${BRAND_NAME.toLowerCase().replace(/\s+/g, '')}design.in`,
+    phoneDisplay: '+91 98765 43210',
+    phoneHref: 'tel:+919876543210',
+    phoneSchema: '+91 98765 43210',
+    whatsappNumber: '919876543210',
+    whatsappMessage: `Hello ${BRAND_NAME} Studio, I would like to book an interior design / architecture consultation.`,
+    email: `studio@${BRAND_NAME.toLowerCase().replace(/\s+/g, '')}design.com`,
     address:
-      'Nilamber Circle, 607/608/609 Sarva Signature, Vasna Bhayli Main Rd, near Linde Corporate Office, Vadodara, Gujarat 390007',
-    shortAddress: '607/608/609 Sarva Signature, Nilamber Circle, Vasna Bhayli Rd, Vadodara',
-    serviceArea: 'Vadodara, Gujarat',
+      'Suite 402, Design District Avenue, Studio Quarter, Metro City 400001',
+    shortAddress: 'Suite 402, Design District Avenue, Metro City',
+    serviceArea: 'Metro City & Surrounding Regions',
+    postalCode: '400001',
+    addressLocality: 'Metro City',
+    addressRegion: 'Design District',
+    addressCountry: 'IN',
     geo: {
-      latitude: 22.2978128,
-      longitude: 73.1398705,
+      latitude: 19.076,
+      longitude: 72.8777,
     },
     googleMapsEmbedUrl:
-      'https://maps.google.com/maps?q=22.2978128,73.1398705&t=&z=16&ie=UTF8&iwloc=&output=embed',
+      'https://maps.google.com/maps?q=19.0760,72.8777&t=&z=13&ie=UTF8&iwloc=&output=embed',
     googleMapsLink:
-      'https://www.google.com/maps/search/?api=1&query=22.2978128,73.1398705',
-    accessibilityNote: 'Wheelchair-accessible entrance and car park available',
+      'https://www.google.com/maps/search/?api=1&query=19.0760,72.8777',
+    accessibilityNote: 'Wheelchair-accessible entrance and client parking available',
     hours: [
       { days: 'Monday – Saturday', time: '10:30 AM – 7:00 PM', open: true },
       { days: 'Sunday', time: 'Closed', open: false },
@@ -72,8 +76,8 @@ export const SITE_CONFIG = {
   },
   rating: {
     score: 4.9,
-    reviewCount: 171,
-    badgeText: '4.9 ★ Rated by 171+ clients on Google',
+    reviewCount: 150,
+    badgeText: '4.9 ★ Rated by 150+ clients on Google',
   },
   navigation: [
     { label: 'About', href: '#about' },
@@ -96,7 +100,7 @@ export const SITE_CONFIG = {
       'Architectural living room interior with slatted walnut ceiling, circular mirror, woven pendant light, cane credenza, and herringbone oak flooring',
     headline: 'Spaces Designed to Be Lived In',
     subheadline:
-      'Architectural design, bespoke interiors, and turnkey construction crafted in Vadodara—balancing quiet luxury, natural materials, and enduring precision.',
+      'Architectural design, bespoke interiors, and turnkey construction—balancing quiet luxury, natural materials, and enduring precision.',
     primaryCta: 'Book Free Consultation',
     secondaryCta: 'View Our Work',
   },
@@ -112,12 +116,12 @@ export const SITE_CONFIG = {
     },
     {
       id: 'reviews',
-      value: 171,
+      value: 150,
       decimals: 0,
       suffix: '+',
       label: 'Verified Client Reviews',
-      sublabel: 'Across Vadodara',
-      isPlaceholder: false,
+      sublabel: 'Editable placeholder',
+      isPlaceholder: true,
     },
     {
       id: 'projects',
@@ -142,7 +146,7 @@ export const SITE_CONFIG = {
     eyebrow: 'The Studio',
     title: 'Architecture, Interiors & Construction Under One Roof',
     paragraphs: [
-      `At ${BRAND_NAME}, we believe extraordinary spaces are born when architectural intent and on-site execution speak the same language. Based in Vadodara, our multidisciplinary practice brings together architects, interior designers, and project engineers in a single cohesive studio.`,
+      `At ${BRAND_NAME}, we believe extraordinary spaces are born when architectural intent and on-site execution speak the same language. Our multidisciplinary practice brings together architects, interior designers, and project engineers in a single cohesive studio.`,
       'By eliminating fragmented contractors and handoff friction, we preserve every millimetre of design integrity—guiding each residence and commercial environment seamlessly from initial structural blueprint to bespoke millwork and final styling.',
     ],
     primaryImage:
@@ -221,7 +225,7 @@ export const SITE_CONFIG = {
       id: 'p1',
       title: 'The Limestone Pavilion Residence',
       category: 'Living',
-      location: 'Vasna Bhayli, Vadodara',
+      location: 'South Boulevard · Private Residence',
       area: '3,400 sq. ft.',
       aspectClass: 'aspect-[4/5]',
       image:
@@ -233,7 +237,7 @@ export const SITE_CONFIG = {
       id: 'p2',
       title: 'Teak & Travertine Culinary Suite',
       category: 'Kitchen',
-      location: 'Alkapuri, Vadodara',
+      location: 'Uptown District · Penthouse',
       area: '420 sq. ft.',
       aspectClass: 'aspect-[4/3]',
       image:
@@ -245,7 +249,7 @@ export const SITE_CONFIG = {
       id: 'p3',
       title: 'Quiet Earth Master Sanctuary',
       category: 'Bedroom',
-      location: 'Sevasi, Vadodara',
+      location: 'Garden Enclave · Villa',
       area: '580 sq. ft.',
       aspectClass: 'aspect-[3/4]',
       image:
@@ -257,7 +261,7 @@ export const SITE_CONFIG = {
       id: 'p4',
       title: 'Aurelia Executive Atelier',
       category: 'Commercial',
-      location: 'Gotri, Vadodara',
+      location: 'Central Business District',
       area: '2,850 sq. ft.',
       aspectClass: 'aspect-[4/3]',
       image:
@@ -269,7 +273,7 @@ export const SITE_CONFIG = {
       id: 'p5',
       title: 'Courtyard Double-Height Villa',
       category: 'Living',
-      location: 'Akota, Vadodara',
+      location: 'Parkside Estate · Villa',
       area: '4,600 sq. ft.',
       aspectClass: 'aspect-[4/5]',
       image:
@@ -281,7 +285,7 @@ export const SITE_CONFIG = {
       id: 'p6',
       title: 'Monolith Brass & Oak Kitchen',
       category: 'Kitchen',
-      location: 'Karelibaug, Vadodara',
+      location: 'Heritage Quarter · Residence',
       area: '360 sq. ft.',
       aspectClass: 'aspect-[4/3]',
       image:
@@ -293,7 +297,7 @@ export const SITE_CONFIG = {
       id: 'p7',
       title: 'Linen & Cane Minimalist Suite',
       category: 'Bedroom',
-      location: 'Manjalpur, Vadodara',
+      location: 'Westwood Avenue · Apartment',
       area: '490 sq. ft.',
       aspectClass: 'aspect-[4/4]',
       image:
@@ -303,9 +307,9 @@ export const SITE_CONFIG = {
     },
     {
       id: 'p8',
-      title: 'Sarva Boutique Wealth Office',
+      title: 'Apex Boutique Wealth Office',
       category: 'Commercial',
-      location: 'New Alkapuri, Vadodara',
+      location: 'Financial District · Suite',
       area: '1,950 sq. ft.',
       aspectClass: 'aspect-[4/3]',
       image:
@@ -369,7 +373,7 @@ export const SITE_CONFIG = {
       {
         title: 'Quality Materials & Trusted Vendors',
         detail:
-          'Authentic plywood grades, certified hardware, and vetted stone and lighting partners across Gujarat.',
+          'Authentic timber grades, certified architectural hardware, and vetted stone and lighting partners.',
       },
       {
         title: 'Clear Timelines',
@@ -387,59 +391,59 @@ export const SITE_CONFIG = {
     {
       id: 't1',
       rating: 5,
-      quote: `${BRAND_NAME} transformed our bare-shell residence on Vasna Bhayli Road into a calm, timeless sanctuary. Every proportion, lighting layer, and stone junction was executed exactly as visualised in 3D.`,
-      name: 'Siddharth & Meera Patel',
-      project: '4BHK Turnkey Residence · Vasna Bhayli',
+      quote: `${BRAND_NAME} transformed our bare-shell residence into a calm, timeless sanctuary. Every proportion, lighting layer, and stone junction was executed exactly as visualised in 3D.`,
+      name: 'Aarav & Meera Kapoor',
+      project: '4BHK Turnkey Residence · Private Estate',
     },
     {
       id: 't2',
       rating: 5,
       quote:
         'What stood out most was their transparency and site discipline. Having architecture, modular kitchen engineering, and turnkey civil execution under one roof saved us months of coordination stress.',
-      name: 'Dr. Ananya Desai',
-      project: 'Bungalow Interiors & Architecture · Alkapuri',
+      name: 'Dr. Ananya Verma',
+      project: 'Villa Interiors & Architecture',
     },
     {
       id: 't3',
       rating: 5,
       quote:
         'Our new executive office feels serene, elevated, and deeply functional. Clients constantly remark on the acoustic calm and custom timber detailing. Delivered right on the promised date.',
-      name: 'Rohan Shah',
-      project: 'Corporate Office Interiors · Gotri',
+      name: 'Rohan Malhotra',
+      project: 'Corporate Office Interiors',
     },
     {
       id: 't4',
       rating: 5,
       quote:
         'Even for our compact 3BHK flat, the team brought extraordinary attention to space optimisation and hidden storage. Our modular kitchen and wardrobes still feel brand new a year later.',
-      name: 'Kavita & Nikhil Joshi',
-      project: '3BHK Complete Interiors · Sevasi',
+      name: 'Kavita & Nikhil Sharma',
+      project: '3BHK Complete Interiors',
     },
   ],
   faqs: [
     {
-      question: 'What is the typical cost per sq. ft. for interior design in Vadodara?',
+      question: 'What is the typical cost per sq. ft. for interior design?',
       answer:
-        'Turnkey residential interiors in Vadodara typically start around ₹1,600 to ₹2,200 per sq. ft. for refined essentials and range from ₹2,500 to ₹4,200+ per sq. ft. for bespoke luxury finishes with Italian marble, custom veneers, automation, and designer lighting. After our initial consultation, we share a transparent, itemised estimate tailored to your exact scope.',
+        'Turnkey residential interiors typically start around ₹1,600 to ₹2,200 per sq. ft. for refined essentials and range from ₹2,500 to ₹4,200+ per sq. ft. for bespoke luxury finishes with natural stone, custom veneers, automation, and designer lighting. After our initial consultation, we share a transparent, itemised estimate tailored to your exact scope.',
     },
     {
       question: 'How long does a full residential or commercial project take?',
       answer:
-        'Design development and 3D visualisation generally take 3 to 5 weeks. On-site turnkey execution typically requires 10 to 14 weeks for a 2BHK/3BHK apartment, 4 to 7 months for a luxury bungalow, and 8 to 12 weeks for commercial offices—depending on civil modifications and bespoke finishes.',
+        'Design development and 3D visualisation generally take 3 to 5 weeks. On-site turnkey execution typically requires 10 to 14 weeks for a 2BHK/3BHK apartment, 4 to 7 months for a luxury villa, and 8 to 12 weeks for commercial offices—depending on civil modifications and bespoke finishes.',
     },
     {
       question: 'Do you handle complete turnkey execution and construction?',
-      answer: `Yes. ${BRAND_NAME} operates as an integrated architecture, interior design, and turnkey construction office. We handle civil works, electrical & plumbing (MEP), false ceilings, flooring, modular kitchens, custom carpentry, painting, and final soft-furnishing styling under one roof.`,
+      answer: `Yes. ${BRAND_NAME} operates as an integrated architecture, interior design, and turnkey construction studio. We handle civil works, electrical & plumbing (MEP), false ceilings, flooring, modular kitchens, custom carpentry, painting, and final soft-furnishing styling under one roof.`,
     },
     {
       question: 'How do we start a project with the studio?',
       answer:
-        'Simply book a complimentary discovery consultation using the form beside this section, or call/WhatsApp us on 076002 10409. You can visit our studio at Sarva Signature, Nilamber Circle, Vasna Bhayli Road with your floor plan, and we will walk you through concepts, timelines, and indicative budgets.',
+        'Simply book a complimentary discovery consultation using the form beside this section, or reach out via phone or WhatsApp. You can visit our design studio with your floor plan, and we will walk you through concepts, timelines, and indicative budgets.',
     },
     {
-      question: 'Do you work on compact 2BHK/3BHK flats as well as bungalows?',
+      question: 'Do you work on compact apartments as well as independent villas?',
       answer:
-        'Absolutely. We design and execute thoughtfully crafted 2BHK and 3BHK apartments across Vadodara alongside large independent bungalows, penthouses, and commercial offices. Good space planning matters even more in compact urban homes.',
+        'Absolutely. We design and execute thoughtfully crafted 2BHK and 3BHK apartments alongside large independent villas, penthouses, and commercial offices. Good space planning matters even more in compact urban homes.',
     },
   ],
   formOptions: {
@@ -1178,9 +1182,9 @@ const HeroSection = () => {
 
           {/* Discreet Location Anchor */}
           <div className="mt-8 pt-5 sm:mt-12 sm:pt-6 border-t border-[#F7F3EC]/18 flex flex-wrap items-center gap-x-8 gap-y-2 text-[11px] uppercase tracking-[0.22em] text-[#F7F3EC]/75">
-            <span>Vadodara, Gujarat</span>
+            <span>{SITE_CONFIG.contact.serviceArea}</span>
             <span className="hidden sm:inline text-[#B08D57]">·</span>
-            <span>Sarva Signature, Vasna Bhayli Rd</span>
+            <span>{SITE_CONFIG.contact.shortAddress}</span>
           </div>
         </div>
       </div>
@@ -1354,7 +1358,7 @@ const ServicesSection = () => {
           <SectionHeader
             eyebrow="Capabilities"
             title="Integrated Design & Construction Disciplines"
-            subtitle="From early architectural spatial planning to turnkey residential and commercial execution across Vadodara."
+            subtitle="From early architectural spatial planning to seamless residential and commercial turnkey execution."
           />
           <a
             href="#consultation"
@@ -1426,7 +1430,7 @@ const PortfolioSection = () => {
           <div>
             <SectionHeader
               eyebrow="Selected Works"
-              title="Curated Spaces Across Vadodara"
+              title="Curated Spaces & Signature Works"
               subtitle="An editorial preview of residential sanctuaries, bespoke kitchens, and executive workspaces. Note: All entries below are sample showcase projects for demonstration."
             />
           </div>
@@ -1635,7 +1639,7 @@ const WhyChooseUsSection = () => {
               </div>
 
               <p className="mt-3 text-xs leading-relaxed text-[#1F1F1F]/68 font-light">
-                Trusted by homeowners and businesses across Vadodara for architect-led execution and transparent delivery.
+                Trusted by discerning homeowners and businesses for architect-led execution and transparent delivery.
               </p>
 
               <a
@@ -1826,8 +1830,8 @@ const FaqConsultationSection = () => {
     if (name === 'phone') {
       const digits = trimmed.replace(/\D/g, '');
       if (!trimmed) return 'Please enter your phone number.';
-      if (digits.length < 10 || digits.length > 13)
-        return 'Please enter a valid 10-digit Indian mobile number.';
+      if (digits.length < 7 || digits.length > 15)
+        return 'Please enter a valid phone number.';
     }
     if (name === 'email') {
       if (!trimmed) return 'Please enter your email address.';
@@ -1890,7 +1894,7 @@ const FaqConsultationSection = () => {
             <SectionHeader
               eyebrow="Common Questions"
               title="Clarity Before We Begin"
-              subtitle="Essential details on studio investments, timelines, and how we partner with clients in Vadodara."
+              subtitle="Essential details on studio investments, timelines, and how we partner with clients."
             />
 
             <div className="mt-10 border-t border-[#1F1F1F]/12">
@@ -1935,7 +1939,7 @@ const FaqConsultationSection = () => {
                   <p className="mt-2 text-sm text-[#1F1F1F]/70 font-light leading-relaxed">
                     Your consultation request for{' '}
                     <span className="font-medium text-[#1F1F1F]">{formData.projectType}</span> has
-                    been received. Our Vadodara studio team will reach out shortly on{' '}
+                    been received. Our studio team will reach out shortly on{' '}
                     <span className="font-medium text-[#1F1F1F]">{formData.phone}</span>.
                   </p>
                   <button
@@ -1963,7 +1967,7 @@ const FaqConsultationSection = () => {
                       value={formData.name}
                       onChange={handleChange}
                       onBlur={handleBlur}
-                      placeholder="e.g., Aarav Mehta"
+                      placeholder="e.g., Alex Morgan"
                       className={`w-full px-4 py-3 bg-[#F7F3EC]/55 border text-sm text-[#1F1F1F] placeholder:text-[#1F1F1F]/35 focus:outline-none focus:bg-white transition-colors ${
                         errors.name
                           ? 'border-red-600/70 focus:border-red-600'
@@ -1991,7 +1995,7 @@ const FaqConsultationSection = () => {
                         value={formData.phone}
                         onChange={handleChange}
                         onBlur={handleBlur}
-                        placeholder="+91 98XXX XXXXX"
+                        placeholder="+91 98765 43210"
                         className={`w-full px-4 py-3 bg-[#F7F3EC]/55 border text-sm text-[#1F1F1F] placeholder:text-[#1F1F1F]/35 focus:outline-none focus:bg-white transition-colors ${
                           errors.phone
                             ? 'border-red-600/70 focus:border-red-600'
@@ -2083,7 +2087,7 @@ const FaqConsultationSection = () => {
                       htmlFor="consult-message"
                       className="block text-[11px] uppercase tracking-[0.18em] text-[#1F1F1F]/70 mb-1.5"
                     >
-                      Project Details & Area in Vadodara
+                      Project Details & Location
                     </label>
                     <textarea
                       id="consult-message"
@@ -2131,8 +2135,8 @@ const ContactSection = () => {
         <FadeUp>
           <SectionHeader
             eyebrow="Visit The Studio"
-            title="Meet Us in Vadodara"
-            subtitle="Step into our design office near Nilamber Circle to explore material libraries, bespoke finishes, and discuss your architectural vision."
+            title="Meet Us at the Studio"
+            subtitle="Step into our design office to explore curated material libraries, bespoke finishes, and discuss your architectural vision."
           />
         </FadeUp>
 
@@ -2216,11 +2220,11 @@ const ContactSection = () => {
             </div>
           </FadeUp>
 
-          {/* Right: Embedded Google Map centered on 22.2978128, 73.1398705 */}
+          {/* Right: Embedded Google Map */}
           <FadeUp delay={120} className="lg:col-span-7 flex flex-col">
             <div className="relative flex-1 min-h-[340px] sm:min-h-[420px] bg-[#E3DCD0] border border-[#1F1F1F]/12 overflow-hidden">
               <iframe
-                title={`${SITE_CONFIG.brandName} Studio Location in Vadodara`}
+                title={`${SITE_CONFIG.brandName} Studio Location`}
                 src={SITE_CONFIG.contact.googleMapsEmbedUrl}
                 className="w-full h-full min-h-[340px] sm:min-h-[420px] border-0 grayscale-[25%] contrast-[1.02]"
                 loading="lazy"
@@ -2230,10 +2234,7 @@ const ContactSection = () => {
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-4 text-xs text-[#1F1F1F]/65">
-              <span>
-                Coordinates: {SITE_CONFIG.contact.geo.latitude},{' '}
-                {SITE_CONFIG.contact.geo.longitude}
-              </span>
+              <span>{SITE_CONFIG.contact.shortAddress}</span>
               <a
                 href={SITE_CONFIG.contact.googleMapsLink}
                 target="_blank"
@@ -2285,7 +2286,7 @@ const Footer = () => {
               {SITE_CONFIG.tagline}
             </p>
             <p className="text-sm leading-relaxed text-[#F7F3EC]/65 font-light max-w-sm">
-              A Vadodara-based interior architecture and turnkey construction practice creating serene, enduring residential and commercial spaces.
+              An integrated interior architecture and turnkey construction practice creating serene, enduring residential and commercial spaces.
             </p>
 
             {/* Social Links */}
@@ -2516,12 +2517,11 @@ export default function App() {
         telephone: SITE_CONFIG.contact.phoneSchema,
         address: {
           '@type': 'PostalAddress',
-          streetAddress:
-            'Nilamber Circle, 607/608/609 Sarva Signature, Vasna Bhayli Main Rd, near Linde Corporate Office',
-          addressLocality: 'Vadodara',
-          addressRegion: 'Gujarat',
-          postalCode: '390007',
-          addressCountry: 'IN',
+          streetAddress: SITE_CONFIG.contact.address,
+          addressLocality: SITE_CONFIG.contact.addressLocality,
+          addressRegion: SITE_CONFIG.contact.addressRegion,
+          postalCode: SITE_CONFIG.contact.postalCode,
+          addressCountry: SITE_CONFIG.contact.addressCountry,
         },
         geo: {
           '@type': 'GeoCoordinates',
