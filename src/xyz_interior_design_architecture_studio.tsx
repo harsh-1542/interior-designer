@@ -86,10 +86,14 @@ export const SITE_CONFIG = {
   hero: {
     image:
       'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85',
+    mobileImage:
+      'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1080&h=1600&q=85',
     fallbackImage:
       'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85',
     imageAlt:
       'Luxury contemporary living room interior featuring sculptural neutral sofas, warm wood architectural wall paneling, natural stone coffee table, and ambient lighting',
+    mobileImageAlt:
+      'Architectural living room interior with slatted walnut ceiling, circular mirror, woven pendant light, cane credenza, and herringbone oak flooring',
     headline: 'Spaces Designed to Be Lived In',
     subheadline:
       'Architectural design, bespoke interiors, and turnkey construction crafted in Vadodara—balancing quiet luxury, natural materials, and enduring precision.',
@@ -682,6 +686,7 @@ const SectionHeader = ({
  */
 const EditorialImage = ({
   src,
+  mobileSrc = null,
   fallbackSrc = null,
   alt,
   className = '',
@@ -689,14 +694,20 @@ const EditorialImage = ({
   priority = false,
 }) => {
   const [currentSrc, setCurrentSrc] = useState(src);
+  const [useMobileSource, setUseMobileSource] = useState(Boolean(mobileSrc));
   const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
     setCurrentSrc(src);
+    setUseMobileSource(Boolean(mobileSrc));
     setHasError(false);
-  }, [src]);
+  }, [src, mobileSrc]);
 
   const handleImageError = () => {
+    if (useMobileSource) {
+      setUseMobileSource(false);
+      return;
+    }
     if (fallbackSrc && currentSrc !== fallbackSrc) {
       setCurrentSrc(fallbackSrc);
     } else {
@@ -721,7 +732,7 @@ const EditorialImage = ({
     );
   }
 
-  return (
+  const imgElement = (
     <img
       src={currentSrc}
       alt={alt}
@@ -731,6 +742,17 @@ const EditorialImage = ({
       className={className}
     />
   );
+
+  if (useMobileSource && mobileSrc) {
+    return (
+      <picture className="block w-full h-full">
+        <source media="(max-width: 767px)" srcSet={mobileSrc} />
+        {imgElement}
+      </picture>
+    );
+  }
+
+  return imgElement;
 };
 
 /**
@@ -1092,30 +1114,31 @@ const HeroSection = () => {
       id="top"
       className="relative min-h-screen flex items-end sm:items-center overflow-hidden bg-[#1A1917]"
     >
-      {/* Full-bleed Luxury Living Room Photography */}
+      {/* Full-bleed Luxury Living Room Photography (responsive desktop + mobile art direction) */}
       <div className="absolute inset-0">
         <EditorialImage
           src={SITE_CONFIG.hero.image}
+          mobileSrc={SITE_CONFIG.hero.mobileImage}
           fallbackSrc={SITE_CONFIG.hero.fallbackImage}
           alt={SITE_CONFIG.hero.imageAlt}
           lazy={false}
           priority={true}
           className="w-full h-full object-cover object-center animate-hero-zoom"
         />
-        {/* Balanced Editorial Scrim: light, airy depth while preserving crisp text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#141311]/48 via-[#141311]/20 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#141311]/38 via-transparent to-[#141311]/12" />
+        {/* Balanced Editorial Scrim: leaves upper room showcase bright on mobile while anchoring text legibility below */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#141311]/35 md:from-[#141311]/48 via-[#141311]/12 md:via-[#141311]/20 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#141311]/72 md:from-[#141311]/38 via-[#141311]/28 md:via-transparent to-[#141311]/18 md:to-[#141311]/12" />
       </div>
 
       {/* Hero Content */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12 pt-32 pb-20 sm:py-32">
+      <div className="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12 pt-44 pb-24 sm:py-32">
         <div className="max-w-3xl animate-page-enter">
           {/* Refined Glassmorphic Google Rating Badge */}
           <a
             href={SITE_CONFIG.contact.googleMapsLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#F7F3EC]/12 border border-[#F7F3EC]/25 backdrop-blur-md text-[#F7F3EC] text-xs tracking-wide hover:bg-[#F7F3EC]/20 transition-colors duration-300 mb-7"
+            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#F7F3EC]/12 border border-[#F7F3EC]/25 backdrop-blur-md text-[#F7F3EC] text-xs tracking-wide hover:bg-[#F7F3EC]/20 transition-colors duration-300 mb-5 sm:mb-7"
           >
             <span className="flex items-center text-[#D4B075]">
               <Star className="w-3.5 h-3.5 fill-[#D4B075]" />
@@ -1131,12 +1154,12 @@ const HeroSection = () => {
           </h1>
 
           {/* Subheadline in Pure White */}
-          <p className="mt-6 text-base sm:text-lg lg:text-[19px] leading-relaxed text-white font-light max-w-2xl drop-shadow-[0_1px_10px_rgba(0,0,0,0.28)]">
+          <p className="mt-4 sm:mt-6 text-base sm:text-lg lg:text-[19px] leading-relaxed text-white font-light max-w-2xl drop-shadow-[0_1px_10px_rgba(0,0,0,0.28)]">
             {SITE_CONFIG.hero.subheadline}
           </p>
 
           {/* Dual Editorial CTAs */}
-          <div className="mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <div className="mt-7 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
             <a
               href="#consultation"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#B08D57] hover:bg-[#9E7B46] text-[#F7F3EC] text-xs uppercase tracking-[0.22em] font-medium transition-all duration-300 shadow-lg shadow-[#141311]/25"
@@ -1154,7 +1177,7 @@ const HeroSection = () => {
           </div>
 
           {/* Discreet Location Anchor */}
-          <div className="mt-12 pt-6 border-t border-[#F7F3EC]/18 flex flex-wrap items-center gap-x-8 gap-y-2 text-[11px] uppercase tracking-[0.22em] text-[#F7F3EC]/65">
+          <div className="mt-8 pt-5 sm:mt-12 sm:pt-6 border-t border-[#F7F3EC]/18 flex flex-wrap items-center gap-x-8 gap-y-2 text-[11px] uppercase tracking-[0.22em] text-[#F7F3EC]/75">
             <span>Vadodara, Gujarat</span>
             <span className="hidden sm:inline text-[#B08D57]">·</span>
             <span>Sarva Signature, Vasna Bhayli Rd</span>
